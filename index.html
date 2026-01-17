@@ -59,12 +59,21 @@ label{font-weight:bold;margin-top:10px;display:block}
   <h2>King Hussein International Airport</h2>
 </div>
 
-<!-- MAIN PAGE -->
-<header>
-  <div style="font-weight:bold;font-size:18px;">✈ King Hussein International – Electromechanical Maintenance</div>
-  <div id="dt"></div>
-  <div>Parameter: <span id="paramValue">N/A</span></div>
-  <div>🌡 Temp: <span id="tempValue">-- °C</span> | 💧 Humidity: <span id="humidityValue">-- %</span></div>
+<!-- MAIN DASHBOARD -->
+<header id="header">
+  <div class="airport-pro">
+    <div class="plane">✈</div>
+    <div class="airport-title">King Hussein International Airport</div>
+    <div class="airport-sub">Electromechanical Maintenance System</div>
+  </div>
+  <div class="info-bar">
+    <div class="info-item">🕒 <span id="dt"></span></div>
+    <div class="info-item">📊 Parameter: <span class="badge" id="paramValue">Operational</span></div>
+    <div class="info-item">🌡 <span id="tempValue">24 °C</span></div>
+    <div class="info-item">💧 <span id="humidityValue">48 %</span></div>
+    <div class="info-item">🌬 <span id="wind">12 km/h</span></div>
+    <div class="info-item">🧭 <span id="dir">NE</span></div>
+  </div>
 </header>
 
 <main>
